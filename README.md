@@ -1,8 +1,8 @@
-# Motion-Informed Keypoint Pruning for Efficient LightGlue Feature Matchign
+# Motion-Informed Keypoint Pruning for Efficient LightGlue Feature Matching
 
 ## Setup
 
-From the project root, activate your vritual environment and install the dependencies using:
+From the project root, activate your virtual environment and install the dependencies using:
 
 ```bash
 pip install -r requirements.txt
@@ -20,14 +20,14 @@ Visualizes the motion-informed keypoint pruning and the resulting LightGlue matc
 
 ## Running the Experiments
 
-As part of this project three experiments were ran. More information on specifs can be found in the experiments folder README.
+As part of this project, three experiments were run. More details are in the experiments folder README.
 
-Or the following command can be ran to have a basic experiment:
+Or the following command can be run to have a basic experiment:
 ```bash
 python results/experiment_1_speed.py --motion random --gaps 10 50 100 200 --pairs-per-gap 5 --repeats 2 --out experiment1/results/random
 ```
 
-All commands should be ran from the project root. Generated visualization, statistics and plots are saved in the `results/` folder.
+Run all commands from the project root. Generated visualizations, statistics and plots are saved in the `results/` folder.
 
 ## Results
 
