@@ -1,5 +1,8 @@
 # Motion-Informed Keypoint Pruning for Efficient LightGlue Feature Matching
 
+**Computer Vision | Feature Matching | LightGlue**
+
+[**📄 Read the Paper (PDF)**](Motion-Aware-Keypoint-Pruning.pdf)
 ## Setup
 
 From the project root, activate your virtual environment and install the dependencies using:
